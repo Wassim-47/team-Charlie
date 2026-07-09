@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.dashboard-logo-img {
+    width: 155px;
+    max-width: 155px;
+    height: 64px;
+    object-fit: contain;
+    display: block;
+    margin-left: 0;
+    flex-shrink: 0;
+}
+.dashboard-logo-link {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    max-width: 165px;
+    overflow: hidden;
+}
+
+@layer components {
+    .admin-soft-card {
+        @apply rounded-2xl bg-white shadow-sm ring-1 ring-gray-100;
+    }
+}
